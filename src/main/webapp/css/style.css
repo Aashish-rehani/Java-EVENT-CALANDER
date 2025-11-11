@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    width: 80px;
+    height: 60px;
+    text-align: center;
+    vertical-align: top;
+    padding: 5px;
+}
+input[type=text] {
+    width: 70px;
+}
